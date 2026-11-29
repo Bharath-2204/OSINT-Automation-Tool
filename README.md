@@ -56,5 +56,6 @@ With `--json`, stdout contains an array of objects with `module`, `source`,
 `partial`, or `error`. The exit code is 0 for results without lookup errors,
 1 for lookup failures or partial results, and 2 for command-line usage errors.
 
-Run the offline tests from the CLI directory with
-`python -m unittest discover -s ../tests`.
+## Running tests
+After installing the dependencies, run python -m unittest discover -v from the repository root.
+The tests use mocked provider responses and subprocesses, so they run without API keys, network access, Amass, or ExifTool. They cover reputation routing, breach output, metadata errors, partial domain results, and request timeouts.
