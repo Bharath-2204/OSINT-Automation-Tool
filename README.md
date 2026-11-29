@@ -57,5 +57,15 @@ With `--json`, stdout contains an array of objects with `module`, `source`,
 1 for lookup failures or partial results, and 2 for command-line usage errors.
 
 ## Running tests
-After installing the dependencies, run python -m unittest discover -v from the repository root.
-The tests use mocked provider responses and subprocesses, so they run without API keys, network access, Amass, or ExifTool. They cover reputation routing, breach output, metadata errors, partial domain results, and request timeouts.
+
+After installing the dependencies, run these commands from the repository root:
+
+```bash
+cd "OSINT CMD Tool"
+python -m unittest discover -s ../tests -v
+```
+
+The six tests use mocked API responses and subprocesses, so they run without
+API keys, network access, Amass, or ExifTool. They cover VirusTotal domain and
+IP routing, breach output, metadata errors, partial domain results, and
+request timeouts.
